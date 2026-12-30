@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.caminoreal.clientes",
+      "sha256_cert_fingerprints": [
+        "E3:24:FF:95:45:FD:8D:FA:B5:A9:AA:5D:33:B1:73:C9:74:D6:8C:EB:CD:EB:B4:C6:1A:BA:04:B0:B2:17:17:F5"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.caminoreal.choferes",
+      "sha256_cert_fingerprints": [
+        "5D:A2:83:66:B5:30:8B:59:E1:80:C6:A7:9A:2D:15:0A:BB:1F:81:8D:22:38:27:B6:CB:44:9E:23:2E:67:DB:E4"
+      ]
+    }
+  }
+]
