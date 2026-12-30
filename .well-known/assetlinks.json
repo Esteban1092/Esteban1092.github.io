@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.caminoreal.clientes",
       "sha256_cert_fingerprints": [
-        "E3:24:FF:95:45:FD:8D:FA:B5:A9:AA:5D:33:B1:73:C9:74:D6:8C:EB:CD:EB:B4:C6:1A:BA:04:B0:B2:17:17:F5"
+        "E3:24:FF:95:45:FD:8D:FA:B5:A9:AA:5D:33:B1:73:C9:74:D6:8C:EB:CD:EB:B4:C6:1A:BA:04:B0:B2:17:17:F5",
+        "F0:6F:94:6E:37:02:99:12:88:98:B4:BF:89:B0:C6:29:37:17:4A:3F:FF:CF:9F:D8:66:22:FE:0E:F9:FB:7C:BE"
       ]
     }
   },
@@ -19,7 +20,8 @@
       "namespace": "android_app",
       "package_name": "com.caminoreal.choferes",
       "sha256_cert_fingerprints": [
-        "5D:A2:83:66:B5:30:8B:59:E1:80:C6:A7:9A:2D:15:0A:BB:1F:81:8D:22:38:27:B6:CB:44:9E:23:2E:67:DB:E4"
+        "5D:A2:83:66:B5:30:8B:59:E1:80:C6:A7:9A:2D:15:0A:BB:1F:81:8D:22:38:27:B6:CB:44:9E:23:2E:67:DB:E4",
+        "F2:49:B1:EB:AD:30:60:77:B0:8F:5E:81:28:11:E8:8B:84:23:80:BC:FF:DA:0F:D2:11:18:4C:E4:F3:A7:47:EF"
       ]
     }
   }
